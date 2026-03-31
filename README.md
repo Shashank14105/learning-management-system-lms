@@ -81,11 +81,11 @@ Follow these steps to install Java on Windows:
 
 ### Screenshots  
 
-![Step 1 – Download JDK](screenshots/Step-1_1.jpg)  
+![Step 1 – Download JDK](screenshots/Step-1_page-0001.jpg)  
 
-![Step 2 – Install Wizard](screenshots/Step-1_2.jpg)  
+![Step 2 – Install Wizard](screenshots/Step-1_page-0002.jpg)  
 
-![Step 3 – Verify in Command Prompt](screenshots/Step-1_3.jpg)  
+![Step 3 – Verify in Command Prompt](screenshots/Step-1_page-0003.jpg)  
 
 ---
 
@@ -115,11 +115,11 @@ Follow these steps to create and run a Java project in Eclipse:
 
 ### Screenshots  
 
-![Step 1 – Eclipse New Project](screenshots/Step-2_1.jpg)  
+![Step 1 – Eclipse New Project](screenshots/Step-2_page004.jpg)  
 
-![Step 2 – Create Class](screenshots/Step-2_2.jpg)  
+![Step 2 – Create Class](screenshots/Step-2_page-0005.jpg)  
 
-![Step 3 – Run Configuration](screenshots/Step-2_3.jpg)  
+![Step 3 – Run Configuration](screenshots/Step-2_page-0006.jpg)  
 
 
 ## Interface vs Class Inheritance
