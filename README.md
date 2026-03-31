@@ -78,14 +78,7 @@ Follow these steps to install Java on Windows:
 2. Run the installer and follow the prompts.  
 3. Set the JAVA_HOME environment variable and update the PATH.  
 4. Verify installation by running `java -version` in Command Prompt.  
-
-### Screenshots  
-
-![Step 1 – Download JDK](screenshots/Step-1_page-0001.jpg)  
-
-![Step 2 – Install Wizard](screenshots/Step-1_page-0002.jpg)  
-
-![Step 3 – Verify in Command Prompt](screenshots/Step-1_page-0003.jpg)  
+  
 
 ---
 
@@ -112,15 +105,8 @@ Follow these steps to create and run a Java project in Eclipse:
 
 5. **Run the Program**  
    - Click the green **Run** button in the toolbar or press `Ctrl + F11`.
-
-### Screenshots  
-
-![Step 1 – Eclipse New Project](screenshots/Step-2_page004.jpg)  
-
-![Step 2 – Create Class](screenshots/Step-2_page-0005.jpg)  
-
-![Step 3 – Run Configuration](screenshots/Step-2_page-0006.jpg)  
-
+     
+---
 
 ## Interface vs Class Inheritance
 
